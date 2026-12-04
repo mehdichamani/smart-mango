@@ -4,8 +4,9 @@ permissions:
   contents: write
 
 on:
-  schedule:
-    - cron: "0 0 * * *" # every day
+  # Automatic daily sync disabled: this fork intentionally diverges from
+  # upstream (slimmed _worker.js + Persian UI), so auto-merge always conflicts.
+  # Run manually from the Actions tab when an upstream sync is actually wanted.
   workflow_dispatch:
 
 jobs:
